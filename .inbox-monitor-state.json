@@ -1,0 +1,6 @@
+{
+  "mode1_completed": true,
+  "mode1_completed_at": "2026-04-19",
+  "last_run": "2026-04-19",
+  "note": "MODE 1 (initial 10-day backlog) completed. All subsequent runs must use MODE 2 (newer_than:1h)."
+}
