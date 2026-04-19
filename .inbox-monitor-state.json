@@ -1,0 +1,5 @@
+{
+  "mode": "ongoing",
+  "initial_backlog_run_at": "2026-04-19T20:30:00Z",
+  "notes": "Initial MODE 1 backlog summary sent to Slack #all-paragon. All future runs must use MODE 2 (newer_than:1h)."
+}
