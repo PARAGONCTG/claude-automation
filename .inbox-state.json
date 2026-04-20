@@ -1,0 +1,6 @@
+{
+  "mode": "ongoing",
+  "initial_backlog_completed_at": "2026-04-20T06:17:02Z",
+  "last_run_at": "2026-04-20T06:17:02Z",
+  "note": "Initial 10-day backlog was processed. Future runs must use MODE 2 (newer_than:1h) only."
+}
