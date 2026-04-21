@@ -1,0 +1,7 @@
+{
+  "mode1_initial_backlog_completed": true,
+  "mode1_completed_at": "2026-04-21T00:05:00Z",
+  "last_slack_message_ts": "1776729944.685909",
+  "last_slack_channel_id": "C0ATF2WHLKZ",
+  "notes": "MODE 1 (initial 10-day backlog) has been run once. All subsequent runs must use MODE 2 (newer_than:1h)."
+}
