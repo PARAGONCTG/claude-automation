@@ -1,0 +1,6 @@
+{
+  "mode1_initial_backlog_completed": true,
+  "mode1_completed_at": "2026-04-21T18:25:00Z",
+  "last_run_mode": "MODE_1",
+  "notes": "Initial 10-day backlog summary sent to Slack channel #all-paragon. Subsequent runs must use MODE 2 (newer_than:1h)."
+}
