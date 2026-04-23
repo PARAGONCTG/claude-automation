@@ -1,0 +1,8 @@
+{
+  "mode1_initial_backlog_completed": true,
+  "completed_at": "2026-04-23T09:10:00Z",
+  "threads_processed": 11,
+  "counts": { "urgent": 3, "action": 6, "fyi": 2 },
+  "slack_message_link": "https://paragon-7uz1989.slack.com/archives/D0AU9D92CQ1/p1776914044308079",
+  "note": "All future runs should use MODE 2 (newer_than:1h)."
+}
