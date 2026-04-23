@@ -1,0 +1,8 @@
+{
+  "mode1_initial_backlog_completed": true,
+  "first_run_timestamp": "2026-04-23T07:30:00+06:00",
+  "last_slack_message_ts": "1776906546.271239",
+  "slack_channel_id": "C0ATF2WHLKZ",
+  "slack_channel_name": "all-paragon",
+  "notes": "Initial 10-day backlog processed. All future runs must use MODE 2 (newer_than:1h)."
+}
