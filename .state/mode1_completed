@@ -1,0 +1,3 @@
+MODE 1 (initial 10-day backlog) completed: 2026-04-23
+Future runs should use MODE 2 only (newer_than:1h query).
+Slack message: https://paragon-7uz1989.slack.com/archives/C0ATF2WHLKZ/p1776974905008559
