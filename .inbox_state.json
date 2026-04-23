@@ -1,0 +1,5 @@
+{
+  "mode_1_completed": true,
+  "mode_1_completed_at": "2026-04-23T02:10:00Z",
+  "note": "Initial backlog (MODE 1) has been run. All future runs must use MODE 2 (newer_than:1h query)."
+}
