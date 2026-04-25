@@ -1,0 +1,7 @@
+{
+  "initial_backlog_completed": true,
+  "first_run_at": "2026-04-25T02:02:00Z",
+  "last_check_at": "2026-04-25T02:02:00Z",
+  "mode": "ongoing",
+  "note": "MODE 1 (initial backlog) has been completed. All future runs must use MODE 2 (newer_than:1h)."
+}
