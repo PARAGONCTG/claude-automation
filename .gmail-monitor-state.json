@@ -1,0 +1,8 @@
+{
+  "mode_1_completed": true,
+  "first_run_timestamp": "2026-04-26T03:13:00Z",
+  "last_run_timestamp": "2026-04-26T03:13:00Z",
+  "channel_id": "C0ATF2WHLKZ",
+  "channel_name": "all-paragon",
+  "notes": "Initial backlog summary sent. Subsequent runs use MODE 2 (newer_than:1h)."
+}
