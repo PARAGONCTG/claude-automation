@@ -1,0 +1,8 @@
+{
+  "mode": "ongoing",
+  "initial_backlog_completed": true,
+  "last_run_iso": "2026-04-26T08:00:00Z",
+  "last_summary_slack_ts": "1777198683.565359",
+  "channel_id": "C0ATF2WHLKZ",
+  "notes": "Mode 1 (initial backlog) has run. All future runs must use Mode 2 with query: newer_than:1h -in:spam -in:trash -category:promotions -category:social -category:updates -category:forums"
+}
