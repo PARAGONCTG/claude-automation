@@ -1,0 +1,6 @@
+{
+  "initial_backlog_run": true,
+  "initial_backlog_completed_at": "2026-04-27T07:30:00Z",
+  "mode": "MODE_2_ONGOING_MONITORING",
+  "note": "Initial 10-day backlog already sent. All future runs must use MODE 2 (newer_than:1h)."
+}
