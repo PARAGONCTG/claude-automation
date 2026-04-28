@@ -1,0 +1,8 @@
+{
+  "mode_1_completed": true,
+  "mode_1_completed_at": "2026-04-28",
+  "last_run_at": "2026-04-28",
+  "slack_channel_id": "C0ATF2WHLKZ",
+  "slack_channel_name": "all-paragon",
+  "note": "Mode 1 (10-day backlog) has been run. All future runs use Mode 2 (1-hour ongoing monitoring)."
+}
