@@ -1,0 +1,9 @@
+{
+  "mode_1_initial_backlog_completed": true,
+  "completed_at": "2026-04-30T16:30:00Z",
+  "last_run_mode": "initial_backlog",
+  "next_run_mode": "ongoing_monitoring",
+  "ongoing_query": "newer_than:1h -in:spam -in:trash -category:promotions -category:social -category:updates -category:forums",
+  "slack_channel_id": "C0ATF2WHLKZ",
+  "slack_channel_name": "all-paragon"
+}
